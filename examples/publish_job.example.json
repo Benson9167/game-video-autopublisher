@@ -1,0 +1,65 @@
+{
+  "job_id": "ep01_5p_demo_release",
+  "account": "demo_account_1",
+  "video_path": "path/to/output/final_video.mp4",
+  "log_dir": "path/to/output/publish_logs",
+  "douyin": {
+    "title": "新版本核心改动速览：3分钟看懂养成与活动规划",
+    "desc": "",
+    "topics": [
+      "#目标游戏名",
+      "#游戏攻略"
+    ],
+    "cover_4x3": "path/to/output/covers/cover_4x3.png",
+    "cover_3x4": "path/to/output/covers/cover_3x4.png",
+    "enable_game_handle": true,
+    "game_keyword": "目标游戏关键词",
+    "expected_game_title": "目标游戏完整名称",
+    "game_match_substring": "目标游戏",
+    "reuse_existing_draft": false
+  },
+  "bilibili": {
+    "title": "【版本前瞻】新版本核心改动与开荒规划",
+    "desc": "【版本前瞻】新版本核心改动与开荒规划",
+    "main_topic": "#目标游戏名",
+    "topic_fallback_keywords": ["目标游戏"],
+    "tags": [
+      "目标游戏",
+      "游戏攻略",
+      "版本前瞻"
+    ],
+    "cover_16x9": "path/to/output/covers/cover_16x9.png",
+    "cover_4x3": "path/to/output/covers/cover_4x3.png",
+    "declaration": "内容无需标注",
+    "category": "游戏"
+  },
+  "kuaishou": {
+    "title": "新版本核心改动速览：3分钟看懂养成与活动规划",
+    "topics": [
+      "#目标游戏名",
+      "#游戏攻略",
+      "#游戏资讯",
+      "#版本前瞻"
+    ],
+    "cover_3x4": "path/to/output/covers/cover_3x4.png"
+  },
+  "channels": {
+    "title": "新版本核心改动速览：3分钟看懂养成与活动规划",
+    "short_title": "新版本核心改动速览",
+    "topics": [
+      "#目标游戏名",
+      "#游戏攻略"
+    ],
+    "cover_3x4": "path/to/output/covers/cover_3x4.png",
+    "originality_mode": "direct"
+  },
+  "xiaohongshu": {
+    "title": "新版本核心改动速览",
+    "desc": "新版本核心改动速览：3分钟看懂养成与活动规划",
+    "topics": [
+      "#目标游戏名",
+      "#游戏攻略"
+    ],
+    "cover_3x4": "path/to/output/covers/cover_3x4.png"
+  }
+}
